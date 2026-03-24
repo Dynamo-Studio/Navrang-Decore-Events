@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Navrang Decore & Events | Premium Event Planner in Indore</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#1414b8",
+                    "background-light": "#f6f6f8",
+                    "background-dark": "#111121",
+                },
+                fontFamily: {
+                    "display": ["Inter", "sans-serif"]
+                },
+                borderRadius: {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+                },
+            },
+        },
+    }
+</script>
+<style>
+    html { scroll-behavior: smooth; }
+    body { -webkit-tap-highlight-color: transparent; font-family: 'Inter', sans-serif; }
+    .serif-heading { font-family: 'Cormorant Garamond', serif; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    h1,h2,h3,h4,h5,h6,p,a,button,nav,footer,span,li,input,textarea {
+        font-family: 'Inter', sans-serif;
+    }
+    .serif-heading { font-family: 'Cormorant Garamond', serif !important; }
+    /* Instagram embed fix */
+    .ig-reel-wrapper { min-height: 480px; display: flex; align-items: center; justify-content: center; }
+    .ig-reel-wrapper blockquote { margin: 0 auto !important; }
+    /* Gallery hover zoom */
+    .gallery-img { transition: transform 0.4s ease, box-shadow 0.4s ease; }
+    .gallery-img:hover { transform: scale(1.03); box-shadow: 0 20px 40px rgba(20,20,184,0.18); }
+</style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100">
+
+<!-- ===== HEADER ===== -->
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+  <div class="flex items-center gap-2">
+    <div class="text-primary">
+      <span class="material-symbols-outlined text-3xl">celebration</span>
+    </div>
+    <span class="text-xl font-bold tracking-tight text-primary" style="font-family:'Inter',sans-serif;">Navrang Decore &amp; Events</span>
+  </div>
+  <nav class="hidden md:flex items-center gap-8">
+    <a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="index.html">Home</a>
+    <a class="text-sm font-medium hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+    <a class="text-sm font-medium hover:text-primary transition-colors" href="services.html">Services</a>
+    <a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">Contact Us</a>
+  </nav>
+  <div class="flex items-center gap-4">
+    <a href="contact.html" class="hidden lg:flex bg-primary text-white px-5 py-2 rounded-lg text-sm font-bold hover:bg-primary/90 transition-all">
+      Book Now
+    </a>
+    <button id="mob-toggle" class="md:hidden flex p-2 text-slate-600 dark:text-slate-300" aria-label="Open menu">
+      <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+        <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+      </svg>
+    </button>
+  </div>
+</div>
+</div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div id="mob-menu" class="fixed top-0 left-0 w-full bg-background-dark z-[100] flex flex-col items-center justify-center transition-transform duration-500 transform -translate-y-full border-b border-primary/20 shadow-2xl py-8 rounded-b-3xl">
+  <button id="mob-close" class="absolute top-4 right-6 text-white p-2" aria-label="Close menu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+    </svg>
+  </button>
+  <nav class="flex flex-col gap-6 text-center w-full">
+    <a href="index.html" class="mob-link text-2xl font-bold text-primary transition-colors">Home</a>
+    <a href="portfolio.html" class="mob-link text-2xl font-semibold text-white hover:text-primary transition-colors">Portfolio</a>
+    <a href="services.html" class="mob-link text-2xl font-semibold text-white hover:text-primary transition-colors">Services</a>
+    <a href="contact.html" class="mob-link text-2xl font-semibold text-white hover:text-primary transition-colors">Contact Us</a>
+  </nav>
+</div>
+
+<main>
+
+<!-- ===== HERO SECTION ===== -->
+<section class="relative min-h-[870px] flex items-center justify-center overflow-hidden" id="home">
+  <div class="absolute inset-0 z-0">
+    <div class="absolute inset-0 bg-gradient-to-r from-primary/90 to-primary/40 z-10"></div>
+    <img
+      alt="Navrang Decore & Events — beautifully decorated wedding venue in Indore"
+      width="1600" height="870"
+      class="w-full h-full object-cover"
+      src="https://images.unsplash.com/photo-1519741497674-611481863552?w=1600&q=80"
+    />
+  </div>
+  <div class="relative z-20 max-w-4xl px-4 text-center text-white">
+    <h1 class="text-5xl md:text-7xl font-black mb-6 tracking-tight leading-tight serif-heading">
+      Creating Unforgettable Experiences for Every Occasion
+    </h1>
+    <p class="text-lg md:text-xl mb-10 text-slate-100 max-w-2xl mx-auto font-light leading-relaxed">
+      From lavish weddings and corporate events to theme parties and birthday celebrations — Navrang Decore &amp; Events brings your vision to life with creativity and perfection in Indore.
+    </p>
+    <div class="flex flex-col sm:flex-row gap-4 justify-center">
+      <a class="bg-white text-primary px-8 py-4 rounded-xl font-bold text-lg hover:shadow-xl hover:-translate-y-1 transition-all text-center inline-block" href="portfolio.html">
+        View Portfolio
+      </a>
+      <a class="bg-primary/20 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-primary/40 transition-all text-center inline-block" href="services.html">
+        Our Services
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== WHO WE ARE ===== -->
+<section class="py-24 px-4 bg-white dark:bg-slate-950" id="about">
+  <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-16 items-center">
+    <div class="relative">
+      <div class="absolute -top-4 -left-4 w-24 h-24 bg-primary/10 rounded-full blur-3xl"></div>
+      <img
+        alt="Navrang Decore & Events team at work — event decoration in Indore"
+        width="600" height="500"
+        class="rounded-2xl shadow-2xl relative z-10 w-full object-cover"
+        src="https://i.supaimg.com/a418fa45-4302-4f66-99c6-8354eb97a87d/cc1f8508-41da-4fc6-90b9-9f1bd1082040.webp"
+      />
+      <div class="absolute -bottom-6 -right-6 bg-primary p-8 rounded-2xl hidden lg:block">
+        <p class="text-4xl font-black text-white">4.9★</p>
+        <p class="text-sm text-white/80 uppercase tracking-widest">Google Rating</p>
+      </div>
+    </div>
+    <div>
+      <span class="text-primary font-bold uppercase tracking-widest text-sm mb-4 block">Who We Are</span>
+      <h2 class="text-4xl font-bold mb-6 leading-tight">Indore's Most Trusted Event Decoration &amp; Planning Team</h2>
+      <div class="space-y-4 text-slate-600 dark:text-slate-400 leading-relaxed text-lg">
+        <p>
+          Navrang Decore &amp; Events is Indore's premier event management and decoration firm, dedicated to delivering sophisticated, seamless, and memorable experiences. Based in Siyaganj, Indore, our passionate team ensures every detail is curated to perfection.
+        </p>
+        <p>
+          From stunning wedding mandaps and engagement setups to corporate conferences, birthday parties, baby showers, and theme events — we transform your ideas into lifelong memories. Our creativity and commitment have earned us a 4.9-star rating across 12+ happy clients.
+        </p>
+      </div>
+      <div class="mt-8 flex gap-6">
+        <div class="flex flex-col">
+          <span class="text-2xl font-bold text-primary">12+</span>
+          <span class="text-sm text-slate-500 uppercase">Happy Clients</span>
+        </div>
+        <div class="w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
+        <div class="flex flex-col">
+          <span class="text-2xl font-bold text-primary">4.9★</span>
+          <span class="text-sm text-slate-500 uppercase">Google Rating</span>
+        </div>
+        <div class="w-px h-12 bg-slate-200 dark:bg-slate-800"></div>
+        <div class="flex flex-col">
+          <span class="text-2xl font-bold text-primary">100%</span>
+          <span class="text-sm text-slate-500 uppercase">Client Joy</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== OUR VALUES ===== -->
+<section class="py-24 px-4 bg-background-light dark:bg-background-dark" id="values">
+  <div class="max-w-7xl mx-auto text-center mb-16">
+    <span class="text-primary font-bold uppercase tracking-widest text-sm mb-4 block">Our Values</span>
+    <h2 class="text-4xl font-bold">The Pillars of Our Success</h2>
+  </div>
+  <div class="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+    <div class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-primary/5 hover:border-primary/20 transition-all shadow-sm group">
+      <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+        <span class="material-symbols-outlined text-3xl">verified</span>
+      </div>
+      <h3 class="text-xl font-bold mb-3">Integrity</h3>
+      <p class="text-slate-500 dark:text-slate-400 leading-relaxed">We maintain the highest standards of transparency and honesty in every client interaction.</p>
+    </div>
+    <div class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-primary/5 hover:border-primary/20 transition-all shadow-sm group">
+      <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+        <span class="material-symbols-outlined text-3xl">lightbulb</span>
+      </div>
+      <h3 class="text-xl font-bold mb-3">Innovation</h3>
+      <p class="text-slate-500 dark:text-slate-400 leading-relaxed">Always pushing boundaries to create unique, trend-setting event concepts and décor themes.</p>
+    </div>
+    <div class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-primary/5 hover:border-primary/20 transition-all shadow-sm group">
+      <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+        <span class="material-symbols-outlined text-3xl">precision_manufacturing</span>
+      </div>
+      <h3 class="text-xl font-bold mb-3">Precision</h3>
+      <p class="text-slate-500 dark:text-slate-400 leading-relaxed">Meticulous attention to detail ensuring flawless execution from start to finish.</p>
+    </div>
+    <div class="bg-white dark:bg-slate-900 p-8 rounded-2xl border border-primary/5 hover:border-primary/20 transition-all shadow-sm group">
+      <div class="w-14 h-14 bg-primary/10 rounded-xl flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-white transition-all">
+        <span class="material-symbols-outlined text-3xl">groups</span>
+      </div>
+      <h3 class="text-xl font-bold mb-3">Collaboration</h3>
+      <p class="text-slate-500 dark:text-slate-400 leading-relaxed">We work closely with you to ensure your personal vision is captured perfectly.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FEATURED EXPERIENCES (Instagram Reels) ===== -->
+<section class="py-24 px-4 overflow-hidden" id="events">
+  <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-end mb-12 gap-6">
+    <div class="max-w-2xl">
+      <span class="text-primary font-bold uppercase tracking-widest text-sm mb-4 block">Our Work</span>
+      <h2 class="text-4xl font-bold">Featured Experiences</h2>
+      <p class="text-slate-500 mt-4">Watch our latest event reels directly from Instagram — real moments, real magic.</p>
+    </div>
+    <div class="flex gap-4">
+      <button id="scrollLeftBtn" class="w-12 h-12 rounded-full border border-primary/20 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+        <span class="material-symbols-outlined">arrow_back</span>
+      </button>
+      <button id="scrollRightBtn" class="w-12 h-12 rounded-full border border-primary/20 flex items-center justify-center text-primary hover:bg-primary hover:text-white transition-all">
+        <span class="material-symbols-outlined">arrow_forward</span>
+      </button>
+    </div>
+  </div>
+
+  <div id="carouselContainer" class="max-w-7xl mx-auto overflow-x-auto no-scrollbar flex gap-8 pb-8 scroll-smooth snap-x snap-mandatory">
+
+    <!-- Reel 1 -->
+    <div class="min-w-[320px] md:min-w-[420px] snap-start flex-shrink-0">
+      <div class="ig-reel-wrapper rounded-2xl overflow-hidden shadow-lg bg-white">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DLAXivox-9D/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:1px;max-width:540px;min-width:326px;padding:0;width:99.375%;width:-webkit-calc(100% - 2px);width:calc(100% - 2px);">
+          <div style="padding:16px;">
+            <a href="https://www.instagram.com/reel/DLAXivox-9D/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0;text-align:center;text-decoration:none;width:100%;" target="_blank">
+              <div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div>
+              <div style="padding:19% 0;"></div>
+              <div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div>
+              <div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">View this post on Instagram</div></div>
+              <div style="padding:12.5% 0;"></div>
+            </a>
+            <p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;">
+              <a href="https://www.instagram.com/reel/DLAXivox-9D/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Navrang Decore &amp; Events — Event Reel</a>
+            </p>
+          </div>
+        </blockquote>
+      </div>
+      <div class="mt-4 px-2">
+        <span class="bg-primary px-3 py-1 rounded text-xs font-bold text-white mb-2 inline-block">Wedding</span>
+        <h4 class="text-xl font-bold mt-1">Navrang Wedding Décor</h4>
+      </div>
+    </div>
+
+    <!-- Reel 2 -->
+    <div class="min-w-[320px] md:min-w-[420px] snap-start flex-shrink-0">
+      <div class="ig-reel-wrapper rounded-2xl overflow-hidden shadow-lg bg-white">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DGKWSACNeaw/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:1px;max-width:540px;min-width:326px;padding:0;width:99.375%;width:-webkit-calc(100% - 2px);width:calc(100% - 2px);">
+          <div style="padding:16px;">
+            <a href="https://www.instagram.com/reel/DGKWSACNeaw/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0;text-align:center;text-decoration:none;width:100%;" target="_blank">
+              <div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div>
+              <div style="padding:19% 0;"></div>
+              <div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div>
+              <div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">View this post on Instagram</div></div>
+              <div style="padding:12.5% 0;"></div>
+            </a>
+            <p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;">
+              <a href="https://www.instagram.com/reel/DGKWSACNeaw/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Navrang Decore &amp; Events — Event Highlights</a>
+            </p>
+          </div>
+        </blockquote>
+      </div>
+      <div class="mt-4 px-2">
+        <span class="bg-primary px-3 py-1 rounded text-xs font-bold text-white mb-2 inline-block">Celebration</span>
+        <h4 class="text-xl font-bold mt-1">Event Highlights Reel</h4>
+      </div>
+    </div>
+
+    <!-- Reel 3 -->
+    <div class="min-w-[320px] md:min-w-[420px] snap-start flex-shrink-0">
+      <div class="ig-reel-wrapper rounded-2xl overflow-hidden shadow-lg bg-white">
+        <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DRBnhjmjB8u/?utm_source=ig_embed&amp;utm_campaign=loading" data-instgrm-version="14" style="background:#FFF;border:0;border-radius:3px;box-shadow:0 0 1px 0 rgba(0,0,0,0.5),0 1px 10px 0 rgba(0,0,0,0.15);margin:1px;max-width:540px;min-width:326px;padding:0;width:99.375%;width:-webkit-calc(100% - 2px);width:calc(100% - 2px);">
+          <div style="padding:16px;">
+            <a href="https://www.instagram.com/reel/DRBnhjmjB8u/?utm_source=ig_embed&amp;utm_campaign=loading" style="background:#FFFFFF;line-height:0;padding:0;text-align:center;text-decoration:none;width:100%;" target="_blank">
+              <div style="display:flex;flex-direction:row;align-items:center;"><div style="background-color:#F4F4F4;border-radius:50%;flex-grow:0;height:40px;margin-right:14px;width:40px;"></div><div style="display:flex;flex-direction:column;flex-grow:1;justify-content:center;"><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;margin-bottom:6px;width:100px;"></div><div style="background-color:#F4F4F4;border-radius:4px;flex-grow:0;height:14px;width:60px;"></div></div></div>
+              <div style="padding:19% 0;"></div>
+              <div style="display:block;height:50px;margin:0 auto 12px;width:50px;"><svg width="50px" height="50px" viewBox="0 0 60 60" version="1.1" xmlns="http://www.w3.org/2000/svg"><g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd"><g transform="translate(-511.000000, -20.000000)" fill="#000000"><g><path d="M556.869,30.41 C554.814,30.41 553.148,32.076 553.148,34.131 C553.148,36.186 554.814,37.852 556.869,37.852 C558.924,37.852 560.59,36.186 560.59,34.131 C560.59,32.076 558.924,30.41 556.869,30.41 M541,60.657 C535.114,60.657 530.342,55.887 530.342,50 C530.342,44.114 535.114,39.342 541,39.342 C546.887,39.342 551.658,44.114 551.658,50 C551.658,55.887 546.887,60.657 541,60.657 M541,33.886 C532.1,33.886 524.886,41.1 524.886,50 C524.886,58.899 532.1,66.113 541,66.113 C549.9,66.113 557.115,58.899 557.115,50 C557.115,41.1 549.9,33.886 541,33.886 M565.378,62.101 C565.244,65.022 564.756,66.606 564.346,67.663 C563.803,69.06 563.154,70.057 562.106,71.106 C561.058,72.155 560.06,72.803 558.662,73.347 C557.607,73.757 556.021,74.244 553.102,74.378 C549.944,74.521 548.997,74.552 541,74.552 C533.003,74.552 532.056,74.521 528.898,74.378 C525.979,74.244 524.393,73.757 523.338,73.347 C521.94,72.803 520.942,72.155 519.894,71.106 C518.846,70.057 518.197,69.06 517.654,67.663 C517.244,66.606 516.755,65.022 516.623,62.101 C516.479,58.943 516.448,57.996 516.448,50 C516.448,42.003 516.479,41.056 516.623,37.899 C516.755,34.978 517.244,33.391 517.654,32.338 C518.197,30.938 518.846,29.942 519.894,28.894 C520.942,27.846 521.94,27.196 523.338,26.654 C524.393,26.244 525.979,25.756 528.898,25.623 C532.057,25.479 533.004,25.448 541,25.448 C548.997,25.448 549.943,25.479 553.102,25.623 C556.021,25.756 557.607,26.244 558.662,26.654 C560.06,27.196 561.058,27.846 562.106,28.894 C563.154,29.942 563.803,30.938 564.346,32.338 C564.756,33.391 565.244,34.978 565.378,37.899 C565.522,41.056 565.552,42.003 565.552,50 C565.552,57.996 565.522,58.943 565.378,62.101 M570.82,37.631 C570.674,34.438 570.167,32.258 569.425,30.349 C568.659,28.377 567.633,26.702 565.965,25.035 C564.297,23.368 562.623,22.342 560.652,21.575 C558.743,20.834 556.562,20.326 553.369,20.18 C550.169,20.033 549.148,20 541,20 C532.853,20 531.831,20.033 528.631,20.18 C525.438,20.326 523.257,20.834 521.349,21.575 C519.376,22.342 517.703,23.368 516.035,25.035 C514.368,26.702 513.342,28.377 512.574,30.349 C511.834,32.258 511.326,34.438 511.181,37.631 C511.035,40.831 511,41.851 511,50 C511,58.147 511.035,59.17 511.181,62.369 C511.326,65.562 511.834,67.743 512.574,69.651 C513.342,71.625 514.368,73.296 516.035,74.965 C517.703,76.634 519.376,77.658 521.349,78.425 C523.257,79.167 525.438,79.673 528.631,79.82 C531.831,79.965 532.853,80.001 541,80.001 C549.148,80.001 550.169,79.965 553.369,79.82 C556.562,79.673 558.743,79.167 560.652,78.425 C562.623,77.658 564.297,76.634 565.965,74.965 C567.633,73.296 568.659,71.625 569.425,69.651 C570.167,67.743 570.674,65.562 570.82,62.369 C570.966,59.17 571,58.147 571,50 C571,41.851 570.966,40.831 570.82,37.631"></path></g></g></g></svg></div>
+              <div style="padding-top:8px;"><div style="color:#3897f0;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:550;line-height:18px;">View this post on Instagram</div></div>
+              <div style="padding:12.5% 0;"></div>
+            </a>
+            <p style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;line-height:17px;margin-bottom:0;margin-top:8px;overflow:hidden;padding:8px 0 7px;text-align:center;text-overflow:ellipsis;white-space:nowrap;">
+              <a href="https://www.instagram.com/reel/DRBnhjmjB8u/?utm_source=ig_embed&amp;utm_campaign=loading" style="color:#c9c8cd;font-family:Arial,sans-serif;font-size:14px;font-style:normal;font-weight:normal;line-height:17px;text-decoration:none;" target="_blank">Navrang Decore &amp; Events — Theme Party</a>
+            </p>
+          </div>
+        </blockquote>
+      </div>
+      <div class="mt-4 px-2">
+        <span class="bg-primary px-3 py-1 rounded text-xs font-bold text-white mb-2 inline-block">Theme Party</span>
+        <h4 class="text-xl font-bold mt-1">Theme Party Showcase</h4>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ===== PHOTO GALLERY (NEW — below reels) ===== -->
+  <div class="max-w-7xl mx-auto mt-16">
+    <div class="text-center mb-8">
+      <span class="text-primary font-bold uppercase tracking-widest text-sm mb-2 block">A Glimpse of Our Work</span>
+      <h3 class="text-3xl font-bold text-slate-900 dark:text-slate-100">Our Recent Creations</h3>
+    </div>
+
+    <!-- 5-image grid: 1 large left + 4 grid right on desktop; stacked on mobile -->
+    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-4">
+
+      <!-- Large image — spans 2 rows on desktop -->
+      <div class="col-span-2 row-span-2 rounded-2xl overflow-hidden shadow-lg" style="min-height:260px;">
+        <img
+          class="gallery-img w-full h-full object-cover cursor-pointer"
+          style="min-height:260px;"
+          src="https://cdn.jsdelivr.net/gh/Kolparker/Navrang-Decore-Events/na2.webp"
+          alt="Navrang Decore & Events — Event Decoration Indore"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Small image 1 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg h-40 md:h-48">
+        <img
+          class="gallery-img w-full h-full object-cover cursor-pointer"
+          src="https://cdn.jsdelivr.net/gh/Kolparker/Navrang-Decore-Events/na3.webp"
+          alt="Navrang Decore & Events — Theme Party Decoration Indore"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Small image 2 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg h-40 md:h-48">
+        <img
+          class="gallery-img w-full h-full object-cover cursor-pointer"
+          src="https://cdn.jsdelivr.net/gh/Kolparker/Navrang-Decore-Events/na4.webp"
+          alt="Navrang Decore & Events — Corporate Event Indore"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Small image 3 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg h-40 md:h-48">
+        <img
+          class="gallery-img w-full h-full object-cover cursor-pointer"
+          src="https://cdn.jsdelivr.net/gh/Kolparker/Navrang-Decore-Events/na5.webp"
+          alt="Navrang Decore & Events — Baby Shower Decoration Indore"
+          loading="lazy"
+        />
+      </div>
+
+      <!-- Small image 4 -->
+      <div class="rounded-2xl overflow-hidden shadow-lg h-40 md:h-48">
+        <img
+          class="gallery-img w-full h-full object-cover cursor-pointer"
+          src="https://cdn.jsdelivr.net/gh/Kolparker/Navrang-Decore-Events/na6.webp"
+          alt="Navrang Decore & Events — Anniversary Decoration Indore"
+          loading="lazy"
+        />
+      </div>
+
+    </div>
+
+    <!-- Our Projects Button -->
+    <div class="flex justify-center mt-10">
+      <a
+        href="portfolio.html"
+        class="inline-flex items-center gap-2 bg-primary text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-primary/90 hover:-translate-y-1 hover:shadow-xl transition-all"
+      >
+        <span class="material-symbols-outlined text-xl">photo_library</span>
+        Our Projects
+      </a>
+    </div>
+  </div>
+  <!-- END PHOTO GALLERY -->
+
+</section>
+<script async src="//www.instagram.com/embed.js"></script>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="py-24 px-4 bg-primary/5 dark:bg-slate-900/50" id="testimonials">
+  <div class="max-w-7xl mx-auto">
+    <div class="text-center mb-16">
+      <span class="text-primary font-bold uppercase tracking-widest text-sm mb-4 block">Kind Words</span>
+      <h2 class="text-4xl font-bold">What Our Clients Say</h2>
+      <div class="flex items-center justify-center gap-2 mt-4">
+        <span class="text-yellow-400 text-xl">★★★★★</span>
+        <span class="font-bold text-lg">4.9</span>
+        <a href="https://www.google.com/search?q=navrang+decore+%26+events+indore+reviews" target="_blank" class="text-primary text-sm underline ml-1">12 Google Reviews</a>
+      </div>
+    </div>
+    <div class="grid md:grid-cols-3 gap-8">
+
+      <!-- Review 1 -->
+      <div class="bg-white dark:bg-slate-900 p-10 rounded-3xl shadow-sm border border-primary/5">
+        <div class="text-primary mb-6">
+          <span class="material-symbols-outlined text-4xl">format_quote</span>
+        </div>
+        <p class="text-slate-600 dark:text-slate-400 italic mb-8 leading-relaxed">
+          "Awesome job — I will use again in future! I can't say enough great things about my experience. Absolutely outstanding, professional, conscientious, knowledgeable, and helpful in every possible way."
+        </p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">AD</div>
+          <div>
+            <p class="font-bold">Arpit Dhanotiya</p>
+            <p class="text-sm text-slate-500">Happy Client, Indore</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 2 -->
+      <div class="bg-white dark:bg-slate-900 p-10 rounded-3xl shadow-sm border border-primary/5">
+        <div class="text-primary mb-6">
+          <span class="material-symbols-outlined text-4xl">format_quote</span>
+        </div>
+        <p class="text-slate-600 dark:text-slate-400 italic mb-8 leading-relaxed">
+          "It's a great experience with Navrang Events — lots of enjoyment for the unique ideas and concepts. Thanks a lot to the Navrang Events team!"
+        </p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">AR</div>
+          <div>
+            <p class="font-bold">Ankit Rajput</p>
+            <p class="text-sm text-slate-500">Happy Client, Indore</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Review 3 -->
+      <div class="bg-white dark:bg-slate-900 p-10 rounded-3xl shadow-sm border border-primary/5">
+        <div class="text-primary mb-6">
+          <span class="material-symbols-outlined text-4xl">format_quote</span>
+        </div>
+        <p class="text-slate-600 dark:text-slate-400 italic mb-8 leading-relaxed">
+          "Amazing event planner in Indore. Services are memorable and life-time unforgettable. Highly recommended for any special occasion! 🎊"
+        </p>
+        <div class="flex items-center gap-4">
+          <div class="w-12 h-12 rounded-full bg-primary/20 flex items-center justify-center text-primary font-bold">YJ</div>
+          <div>
+            <p class="font-bold">Yogesh Jaiswal</p>
+            <p class="text-sm text-slate-500">Happy Client, Indore</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- ===== MORE SUCCESS STORIES BUTTON (NEW) ===== -->
+    <div class="flex justify-center mt-12">
+      <a
+        href="https://www.google.com/search?client=ms-android-oppo-terr1-rso2&hs=J4sU&sca_esv=23f0f744d103c75c&cs=1&q=navrang+decore+%26+events+indore+reviews&si=AL3DRZEsmMGCryMMFSHJ3StBhOdZ2-6yYkXd_doETEE1OR-qObEOPSunBxBJ2dKL1Kt3SxX9pFPy_IghOwnlocbE34k1Nzoprez5KTD7JTrjC9esgL_cioUs6UQzDlSACGaIvL17gmitRzhp2cwqKIO5q3mWXP7baw%3D%3D&sa=X&ved=2ahUKEwj_oces262TAxWgRmwGHTnkDMsQ9qsLegQIGhAG&biw=423&bih=848&dpr=2.55"
+        target="_blank"
+        class="inline-flex items-center gap-2 border-2 border-primary text-primary px-10 py-4 rounded-xl font-bold text-lg hover:bg-primary hover:text-white transition-all hover:-translate-y-1 hover:shadow-xl"
+      >
+        <span class="material-symbols-outlined text-xl">star</span>
+        More Success Stories
+      </a>
+    </div>
+    <!-- END MORE SUCCESS STORIES BUTTON -->
+
+  </div>
+</section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-[#111121] border-t border-primary/20 py-12 mt-12 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+
+      <!-- Brand column -->
+      <div class="col-span-1 md:col-span-2">
+        <div class="flex items-center gap-2 mb-6">
+          <div class="text-primary">
+            <span class="material-symbols-outlined text-3xl">celebration</span>
+          </div>
+          <h2 class="font-bold text-lg text-white" style="font-family:'Inter',sans-serif;">Navrang Decore &amp; Events</h2>
+        </div>
+        <p class="text-slate-400 max-w-sm mb-6 leading-relaxed">
+          Excellence in Planning. We don't just organize events — we create lifelong memories of joy, colour, and celebration in Indore, Madhya Pradesh.
+        </p>
+        <div class="flex gap-4">
+          <a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors hover:text-white" href="https://www.instagram.com/navrang_decor_events/" target="_blank" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors hover:text-white" href="https://wa.me/918602946760" target="_blank" aria-label="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.659 1.432 5.631 1.433h.005c6.554 0 11.89-5.335 11.893-11.892a11.826 11.826 0 00-3.414-8.413"/></svg>
+          </a>
+          <a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors hover:text-white" href="mailto:navrangevents2221@gmail.com" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="font-bold text-lg mb-6 text-white uppercase tracking-widest text-xs">Quick Links</h3>
+        <ul class="space-y-4 text-slate-400 text-sm">
+          <li><a class="hover:text-white transition-colors" href="index.html">Home</a></li>
+          <li><a class="hover:text-white transition-colors" href="portfolio.html">Our Portfolio</a></li>
+          <li><a class="hover:text-white transition-colors" href="services.html">Services</a></li>
+          <li><a class="hover:text-white transition-colors" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Office / Contact -->
+      <div>
+        <h3 class="font-bold text-lg mb-6 text-white uppercase tracking-widest text-xs">Office</h3>
+        <p class="text-slate-400 mb-4 leading-relaxed text-sm">
+          Office No. 27, Jawahar Marg, Shradhanand Marg Main Rd,<br/>
+          Near Khandelwal Plywood, Siyaganj,<br/>
+          Indore, Madhya Pradesh – 452007
+        </p>
+        <p class="text-slate-400 font-semibold text-sm mb-2">
+          <a href="tel:+918602946760" class="hover:text-white transition-colors">+91 86029 46760</a>
+        </p>
+        <p class="text-slate-400 text-sm mb-2">
+          <a href="mailto:navrangevents2221@gmail.com" class="hover:text-white transition-colors">navrangevents2221@gmail.com</a>
+        </p>
+        <p class="text-slate-400 text-sm">Open 24 Hours — All Days</p>
+      </div>
+
+    </div>
+    <div class="border-t border-white/10 mt-12 pt-8 text-center text-slate-500 text-sm">
+      <p>© 2024 Navrang Decore &amp; Events, Indore. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== WHATSAPP FLOAT BUTTON ===== -->
+<a class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform" href="https://wa.me/918602946760" target="_blank" aria-label="Chat on WhatsApp">
+  <svg fill="currentColor" height="32px" viewBox="0 0 24 24" width="32px" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.659 1.432 5.631 1.433h.005c6.554 0 11.89-5.335 11.893-11.892a11.826 11.826 0 00-3.414-8.413"></path>
+  </svg>
+</a>
+
+<script>
+  // Mobile Menu Logic
+  const mobToggle = document.getElementById('mob-toggle');
+  const mobClose = document.getElementById('mob-close');
+  const mobMenu = document.getElementById('mob-menu');
+  const mobLinks = document.querySelectorAll('.mob-link');
+
+  function openMenu() {
+    mobMenu.classList.remove('-translate-y-full');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    mobMenu.classList.add('-translate-y-full');
+    document.body.style.overflow = '';
+  }
+  if (mobToggle) mobToggle.addEventListener('click', openMenu);
+  if (mobClose) mobClose.addEventListener('click', closeMenu);
+  mobLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+  // Carousel Scroll Logic
+  const scrollLeftBtn = document.getElementById('scrollLeftBtn');
+  const scrollRightBtn = document.getElementById('scrollRightBtn');
+  const carouselContainer = document.getElementById('carouselContainer');
+
+  if (scrollLeftBtn && scrollRightBtn && carouselContainer) {
+    scrollLeftBtn.addEventListener('click', () => {
+      carouselContainer.scrollBy({ left: -450, behavior: 'smooth' });
+    });
+    scrollRightBtn.addEventListener('click', () => {
+      carouselContainer.scrollBy({ left: 450, behavior: 'smooth' });
+    });
+  }
+</script>
+
+</body>
+</html>

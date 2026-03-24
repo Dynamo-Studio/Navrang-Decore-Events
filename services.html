@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html class="dark" lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Our Services | Navrang Decore &amp; Events — Indore</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght@100..700,0..1&display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+    tailwind.config = {
+        darkMode: "class",
+        theme: {
+            extend: {
+                colors: {
+                    "primary": "#1414b8",
+                    "background-light": "#f6f6f8",
+                    "background-dark": "#111121",
+                },
+                fontFamily: {
+                    "display": ["Inter", "sans-serif"]
+                },
+                borderRadius: {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+                },
+            },
+        },
+    }
+</script>
+<style>
+    html { scroll-behavior: smooth; }
+    body {
+        -webkit-tap-highlight-color: transparent;
+        font-family: 'Inter', sans-serif;
+    }
+    .serif-heading { font-family: 'Cormorant Garamond', serif; }
+    h1,h2,h3,h4,h5,h6,p,a,button,nav,footer,span,li {
+        font-family: 'Inter', sans-serif;
+    }
+    .serif-heading { font-family: 'Cormorant Garamond', serif !important; }
+</style>
+</head>
+<body class="font-display bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased overflow-x-hidden">
+
+<!-- ===== HEADER ===== -->
+<header class="sticky top-0 z-50 w-full bg-white/80 dark:bg-background-dark/80 backdrop-blur-md border-b border-primary/10">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-16">
+      <div class="flex items-center gap-2">
+        <div class="text-primary">
+          <span class="material-symbols-outlined text-3xl">celebration</span>
+        </div>
+        <span class="text-xl font-bold tracking-tight text-primary">Navrang Decore &amp; Events</span>
+      </div>
+      <nav class="hidden md:flex items-center gap-8">
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">Home</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="portfolio.html">Portfolio</a>
+        <a class="text-sm font-bold text-primary border-b-2 border-primary pb-1" href="services.html">Services</a>
+        <a class="text-sm font-medium hover:text-primary transition-colors" href="contact.html">Contact Us</a>
+      </nav>
+      <div class="flex items-center gap-4">
+        <a href="contact.html" class="hidden lg:flex bg-primary text-white px-5 py-2 rounded-lg text-sm font-bold hover:bg-primary/90 transition-all">
+          Book Now
+        </a>
+        <button id="mob-toggle" class="md:hidden flex p-2 text-slate-600 dark:text-slate-300" aria-label="Open menu">
+          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== MOBILE MENU ===== -->
+<div id="mob-menu" class="fixed top-0 left-0 w-full bg-background-dark z-[100] flex flex-col items-center justify-center transition-transform duration-500 transform -translate-y-full border-b border-primary/20 shadow-2xl py-8 rounded-b-3xl">
+  <button id="mob-close" class="absolute top-4 right-6 text-white p-2" aria-label="Close menu">
+    <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+      <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+    </svg>
+  </button>
+  <nav class="flex flex-col gap-6 text-center w-full">
+    <a href="index.html" class="mob-link text-2xl font-semibold text-white hover:text-primary transition-colors">Home</a>
+    <a href="portfolio.html" class="mob-link text-2xl font-semibold text-white hover:text-primary transition-colors">Portfolio</a>
+    <a href="services.html" class="mob-link text-2xl font-bold text-primary transition-colors">Services</a>
+    <a href="contact.html" class="mob-link text-2xl font-semibold text-white hover:text-primary transition-colors">Contact Us</a>
+  </nav>
+</div>
+
+<main class="flex-1">
+
+  <!-- ===== HERO BANNER ===== -->
+  <section class="relative h-[400px] w-full overflow-hidden">
+    <div class="absolute inset-0 bg-slate-900/55 z-10"></div>
+    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?w=1600&q=80');"></div>
+    <div class="relative z-20 flex h-full flex-col items-center justify-center px-6 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold text-white mb-4 serif-heading">Memorable Events, Crafted with Love</h1>
+      <p class="max-w-2xl text-lg text-white/90">From intimate birthday parties to grand weddings and corporate events — Navrang Decore &amp; Events in Indore turns every occasion into a timeless memory.</p>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES DETAIL ===== -->
+  <section class="mx-auto max-w-7xl px-6 py-20">
+    <div class="mb-12 text-center">
+      <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100 sm:text-4xl">Our Services</h2>
+      <p class="mt-4 text-slate-600 dark:text-slate-400">Tailored decoration and event planning solutions for every milestone — big or small.</p>
+    </div>
+    <div class="grid gap-16">
+
+      <!-- Service 1: Wedding & Engagement -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="order-2 md:order-1">
+          <h3 class="text-2xl font-bold text-primary mb-4">Wedding &amp; Engagement</h3>
+          <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">Your love story deserves a breathtaking stage. Our wedding and engagement planning is completely bespoke — focusing on exquisite décor, personalized details, floral designs, and flawless execution that reflects the couple's unique identity.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Full-concept floral &amp; stage design</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Mandap, entry gate &amp; aisle décor</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Mehendi &amp; sangeet setups</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> End-to-end event coordination</li>
+          </ul>
+        </div>
+        <div class="h-80 rounded-xl overflow-hidden order-1 md:order-2">
+          <img
+            alt="Wedding decoration setup by Navrang Decore & Events, Indore"
+            width="800" height="320"
+            class="h-full w-full object-cover hover:scale-105 transition-transform duration-500"
+            src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800&q=80"
+          />
+        </div>
+      </div>
+
+      <!-- Service 2: Birthday Party Planning -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="h-80 rounded-xl overflow-hidden">
+          <img
+            alt="Birthday party decoration by Navrang Decore & Events, Indore"
+            width="800" height="320"
+            class="h-full w-full object-cover hover:scale-105 transition-transform duration-500"
+            src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=800&q=80"
+          />
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold text-primary mb-4">Birthday Party Planning</h3>
+          <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">Celebrate life's most precious moments in style. Whether it's a 1st birthday, a 16th, or a 50th milestone — we design and decorate vibrant, personalised birthday experiences that leave guests speechless and memories that last a lifetime.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Custom theme &amp; balloon décor</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Children's &amp; adult party setups</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Cake table, backdrop &amp; props</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Surprise party arrangements</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 3: Theme Parties -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="order-2 md:order-1">
+          <h3 class="text-2xl font-bold text-primary mb-4">Theme Parties</h3>
+          <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">Transform any venue into a magical world. From Bollywood nights and tropical luau parties to fantasy fairy tales and retro classics — our creative team brings any theme concept to vivid, immersive life with stunning décor and curated atmospheres.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Full venue theme transformation</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Custom props &amp; installations</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Themed lighting &amp; ambiance</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Bollywood, retro, floral &amp; more</li>
+          </ul>
+        </div>
+        <div class="h-80 rounded-xl overflow-hidden order-1 md:order-2">
+          <img
+            alt="Theme party decoration by Navrang Decore & Events, Indore"
+            width="800" height="320"
+            class="h-full w-full object-cover hover:scale-105 transition-transform duration-500"
+            src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=800&q=80"
+          />
+        </div>
+      </div>
+
+      <!-- Service 4: Corporate & Conference Events -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="h-80 rounded-xl overflow-hidden">
+          <img
+            alt="Corporate and conference event setup by Navrang Decore & Events, Indore"
+            width="800" height="320"
+            class="h-full w-full object-cover hover:scale-105 transition-transform duration-500"
+            src="https://images.unsplash.com/photo-1511578314322-379afb476865?w=800&q=80"
+          />
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold text-primary mb-4">Corporate &amp; Conference Events</h3>
+          <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">Elevate your brand with sophisticated corporate events, conferences, and product launches. We handle everything from professional stage setups and branding to seamless logistics, décor, and guest management that reflects your company's values.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Stage &amp; branding setup</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Conference hall decoration</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Product launches &amp; galas</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> School &amp; institutional events</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Service 5: Baby Shower & Religious Events -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="order-2 md:order-1">
+          <h3 class="text-2xl font-bold text-primary mb-4">Baby Shower &amp; Religious Events</h3>
+          <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">Welcome new life and honour sacred traditions with beautifully decorated celebrations. From dreamy pastel baby shower setups to spiritually uplifting religious ceremonies — we design environments that feel warm, meaningful, and visually stunning.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Baby shower &amp; gender reveal décor</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Pooja, havan &amp; puja setups</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Navratri, festival &amp; religious events</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Floral &amp; traditional decorations</li>
+          </ul>
+        </div>
+        <div class="h-80 rounded-xl overflow-hidden order-1 md:order-2">
+          <img
+            alt="Baby shower and religious event decoration by Navrang Decore & Events, Indore"
+            width="800" height="320"
+            class="h-full w-full object-cover hover:scale-105 transition-transform duration-500"
+            src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&q=80"
+          />
+        </div>
+      </div>
+
+      <!-- Service 6: Anniversary & Catering -->
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="h-80 rounded-xl overflow-hidden">
+          <img
+            alt="Anniversary and catering event by Navrang Decore & Events, Indore"
+            width="800" height="320"
+            class="h-full w-full object-cover hover:scale-105 transition-transform duration-500"
+            src="https://images.unsplash.com/photo-1567521464027-f127ff144326?w=800&q=80"
+          />
+        </div>
+        <div>
+          <h3 class="text-2xl font-bold text-primary mb-4">Anniversary, Catering &amp; More</h3>
+          <p class="text-slate-600 dark:text-slate-400 mb-6 leading-relaxed">From romantic anniversary setups and retirement parties to bar &amp; bat mitzvahs, quinceaneras, and full-service catering — we cover every kind of celebration. No event is too small or too grand for the Navrang team.</p>
+          <ul class="space-y-2">
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Anniversary &amp; retirement party planning</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Bar &amp; bat mitzvah arrangements</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Catering coordination</li>
+            <li class="flex items-center gap-2"><span class="material-symbols-outlined text-primary text-sm">check_circle</span> Quinceanera &amp; specialty events</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== WHY CHOOSE US ===== -->
+  <section class="bg-primary/5 dark:bg-primary/10 py-20">
+    <div class="mx-auto max-w-7xl px-6">
+      <div class="mb-12 text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Why Choose Navrang?</h2>
+        <p class="mt-4 text-slate-600 dark:text-slate-400">The Navrang difference lies in our passion, creativity, and commitment to every client.</p>
+      </div>
+      <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="flex flex-col items-center text-center p-6 bg-white dark:bg-background-dark rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+          <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary">
+            <span class="material-symbols-outlined text-3xl">verified</span>
+          </div>
+          <h3 class="text-lg font-bold">Precision</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Minute-by-minute planning ensures everything runs perfectly on your special day.</p>
+        </div>
+        <div class="flex flex-col items-center text-center p-6 bg-white dark:bg-background-dark rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+          <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary">
+            <span class="material-symbols-outlined text-3xl">palette</span>
+          </div>
+          <h3 class="text-lg font-bold">Creativity</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Unique concepts and vibrant décor ideas that push the boundaries of ordinary event design.</p>
+        </div>
+        <div class="flex flex-col items-center text-center p-6 bg-white dark:bg-background-dark rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+          <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary">
+            <span class="material-symbols-outlined text-3xl">hub</span>
+          </div>
+          <h3 class="text-lg font-bold">Local Network</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Strong ties with the best vendors, venues, caterers, and decorators in Indore.</p>
+        </div>
+        <div class="flex flex-col items-center text-center p-6 bg-white dark:bg-background-dark rounded-xl shadow-sm border border-slate-100 dark:border-slate-800">
+          <div class="mb-4 flex h-14 w-14 items-center justify-center rounded-full bg-primary/10 text-primary">
+            <span class="material-symbols-outlined text-3xl">psychology</span>
+          </div>
+          <h3 class="text-lg font-bold">Expertise</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">A passionate and experienced team with a 4.9-star Google rating and 100% client satisfaction.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== OUR PROCESS ===== -->
+  <section class="mx-auto max-w-7xl px-6 py-20">
+    <div class="mb-16 text-center">
+      <h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-slate-100">Our Process</h2>
+      <p class="mt-4 text-slate-600 dark:text-slate-400">How we turn your ideas into a celebration you'll remember forever.</p>
+    </div>
+    <div class="relative grid gap-8 md:grid-cols-4">
+      <div class="absolute top-12 left-0 right-0 hidden h-0.5 bg-slate-200 dark:bg-slate-800 md:block"></div>
+      <div class="relative flex flex-col items-center text-center">
+        <div class="z-10 mb-6 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white font-bold">1</div>
+        <h4 class="text-xl font-bold mb-2">Consultation</h4>
+        <p class="text-slate-600 dark:text-slate-400 text-sm">We start by understanding your vision, event type, date, guest count, and budget requirements.</p>
+      </div>
+      <div class="relative flex flex-col items-center text-center">
+        <div class="z-10 mb-6 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white font-bold">2</div>
+        <h4 class="text-xl font-bold mb-2">Concept</h4>
+        <p class="text-slate-600 dark:text-slate-400 text-sm">Our creative team develops a comprehensive visual theme, colour palette, and décor plan for your approval.</p>
+      </div>
+      <div class="relative flex flex-col items-center text-center">
+        <div class="z-10 mb-6 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white font-bold">3</div>
+        <h4 class="text-xl font-bold mb-2">Coordination</h4>
+        <p class="text-slate-600 dark:text-slate-400 text-sm">We manage all vendor logistics, material sourcing, timelines, and setup behind the scenes so you're stress-free.</p>
+      </div>
+      <div class="relative flex flex-col items-center text-center">
+        <div class="z-10 mb-6 flex h-12 w-12 items-center justify-center rounded-full bg-primary text-white font-bold">4</div>
+        <h4 class="text-xl font-bold mb-2">Celebration</h4>
+        <p class="text-slate-600 dark:text-slate-400 text-sm">On-site execution by our team ensures a flawless, stunning event so you can enjoy every single moment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CTA BANNER ===== -->
+  <section class="mx-auto max-w-7xl px-6 py-20">
+    <div class="rounded-2xl bg-primary px-8 py-16 text-center text-white">
+      <h2 class="text-3xl font-bold mb-4">Ready to plan your next celebration?</h2>
+      <p class="mb-8 text-white/80 max-w-2xl mx-auto text-lg">Contact our planning team in Indore today for a free personalised consultation and let's create something extraordinary together.</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-4">
+        <a href="contact.html" class="rounded-lg bg-white px-8 py-3 font-bold text-primary transition-colors hover:bg-slate-100 flex items-center justify-center">
+          Book a Consultation
+        </a>
+        <a href="portfolio.html" class="rounded-lg border border-white px-8 py-3 font-bold text-white transition-colors hover:bg-white/10 flex items-center justify-center">
+          View Portfolio
+        </a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ===== FOOTER ===== -->
+<footer class="bg-[#111121] border-t border-primary/20 py-12 mt-12 text-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-4 gap-12">
+
+      <!-- Brand -->
+      <div class="col-span-1 md:col-span-2">
+        <div class="flex items-center gap-2 mb-6">
+          <div class="text-primary">
+            <span class="material-symbols-outlined text-3xl">celebration</span>
+          </div>
+          <h2 class="font-bold text-lg text-white">Navrang Decore &amp; Events</h2>
+        </div>
+        <p class="text-slate-400 max-w-sm mb-6 leading-relaxed">
+          Excellence in Planning. We don't just organize events — we create lifelong memories of joy, colour, and celebration in Indore, Madhya Pradesh.
+        </p>
+        <div class="flex gap-4">
+          <a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors hover:text-white" href="https://www.instagram.com/navrang_decor_events/" target="_blank" aria-label="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors hover:text-white" href="https://wa.me/918602946760" target="_blank" aria-label="WhatsApp">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.659 1.432 5.631 1.433h.005c6.554 0 11.89-5.335 11.893-11.892a11.826 11.826 0 00-3.414-8.413"/></svg>
+          </a>
+          <a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-primary transition-colors hover:text-white" href="mailto:navrangevents2221@gmail.com" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h3 class="font-bold text-lg mb-6 text-white uppercase tracking-widest text-xs">Quick Links</h3>
+        <ul class="space-y-4 text-slate-400 text-sm">
+          <li><a class="hover:text-white transition-colors" href="index.html">Home</a></li>
+          <li><a class="hover:text-white transition-colors" href="portfolio.html">Our Portfolio</a></li>
+          <li><a class="text-primary font-bold" href="services.html">Services</a></li>
+          <li><a class="hover:text-white transition-colors" href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Office -->
+      <div>
+        <h3 class="font-bold text-lg mb-6 text-white uppercase tracking-widest text-xs">Office</h3>
+        <p class="text-slate-400 mb-4 leading-relaxed text-sm">
+          Office No. 27, Jawahar Marg,<br/>
+          Shradhanand Marg Main Rd,<br/>
+          Near Khandelwal Plywood,<br/>
+          Siyaganj, Indore – 452007<br/>
+          Madhya Pradesh, India
+        </p>
+        <p class="text-slate-400 font-semibold text-sm mb-1">
+          <a href="tel:+918602946760" class="hover:text-white transition-colors">+91 86029 46760</a>
+        </p>
+        <p class="text-slate-400 text-sm mb-2">
+          <a href="mailto:navrangevents2221@gmail.com" class="hover:text-white transition-colors">navrangevents2221@gmail.com</a>
+        </p>
+        <p class="text-slate-400 text-sm">Open 24 Hours — All Days</p>
+      </div>
+
+    </div>
+    <div class="border-t border-white/10 mt-12 pt-8 text-center text-slate-500 text-sm">
+      <p>© 2024 Navrang Decore &amp; Events, Indore. All rights reserved.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== WHATSAPP FLOAT BUTTON ===== -->
+<a class="fixed bottom-8 right-8 z-50 bg-[#25D366] text-white w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-transform" href="https://wa.me/918602946760" target="_blank" aria-label="Chat on WhatsApp">
+  <svg fill="currentColor" height="32px" viewBox="0 0 24 24" width="32px" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.72.937 3.659 1.432 5.631 1.433h.005c6.554 0 11.89-5.335 11.893-11.892a11.826 11.826 0 00-3.414-8.413z"></path>
+  </svg>
+</a>
+
+<script>
+  const mobToggle = document.getElementById('mob-toggle');
+  const mobClose = document.getElementById('mob-close');
+  const mobMenu = document.getElementById('mob-menu');
+  const mobLinks = document.querySelectorAll('.mob-link');
+
+  function openMenu() {
+    mobMenu.classList.remove('-translate-y-full');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeMenu() {
+    mobMenu.classList.add('-translate-y-full');
+    document.body.style.overflow = '';
+  }
+  if (mobToggle) mobToggle.addEventListener('click', openMenu);
+  if (mobClose) mobClose.addEventListener('click', closeMenu);
+  mobLinks.forEach(link => link.addEventListener('click', closeMenu));
+</script>
+
+</body>
+</html>
